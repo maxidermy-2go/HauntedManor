@@ -1,5 +1,14 @@
 # HauntedManor
 
+12/10 meeting, Juni + jacob. Things left to do:
+- Changing start/win screen images
+- Adjusting values for the launch in the player BP
+- Placing the BP_Gun where you actually want it
+- There's a door that needs to be textured by the Player Start
+- Use my Discord message to change the crosshair if you want
+- Change the splash art and icon from Project Settings > Windows
+- Attempt to package game, remove uneccessary assets if needed
+
 Jacob meeting 12/10, additional things to do:
 - Fix the Pistol animation sequences so the arms aren't in the middle of the screen covering it (Open the Anim Sequence, rotate the forearms or clavicles down, press S to create a keyframe)
 - Cooldown for firing the gun
